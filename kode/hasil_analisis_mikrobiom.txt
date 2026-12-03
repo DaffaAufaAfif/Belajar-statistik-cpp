@@ -1,0 +1,17 @@
+=========================================================
+        LAPORAN ANALISIS MIKROBIOM USUS (SIMULASI EAS)   
+=========================================================
+Total Pasien Terbaca: 10
+
+Kelompok           n      Mean    StdDev       Min       Max
+------------------------------------------------------------
+Semua             10     29.17     22.70      8.40     61.40
+Sehat              6     11.83      2.59      8.40     15.00
+Infeksi            4     55.18      5.63     48.90     61.40
+
+Daftar Pasien dengan Rasio Bakteri Jahat > 40%:
+ - P03 (Infeksi) | Jahat: 52.30% | pH: 5.90
+ - P05 (Infeksi) | Jahat: 58.10% | pH: 5.70
+ - P07 (Infeksi) | Jahat: 48.90% | pH: 6.10
+ - P09 (Infeksi) | Jahat: 61.40% | pH: 5.60
+=========================================================

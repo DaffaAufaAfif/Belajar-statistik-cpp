@@ -1,0 +1,4 @@
+=== RINGKASAN NILAI MAHASISWA ===
+Jumlah Mahasiswa : 8
+Rata-rata Nilai  : 79.88
+Catatan          : Ditambahkan dengan mode ios::app

@@ -1,0 +1,20 @@
+# Compiled binaries
+kode/01_function_dan_scope
+kode/02_pointer_dan_reference
+kode/03_struct_union_typedef
+kode/04_fstream_dasar
+kode/05_sstream_vector_csv
+kode/06_simulasi_eas_lengkap
+kode/coba
+kode/test_vending-machine
+*.out
+*.exe
+*.o
+
+# Editor & tool directories
+.vscode/
+.cph/
+kode/.cph/
+
+# Private notes
+PANDUAN_MENGAJAR.md

@@ -1,0 +1,11 @@
+Pasien_ID Kelompok Bakteri_Baik Bakteri_Jahat pH_Usus
+P01 Sehat 82.4 11.2 6.8
+P02 Sehat 79.1 14.5 6.9
+P03 Infeksi 41.0 52.3 5.9
+P04 Sehat 85.6 9.8 7.0
+P05 Infeksi 38.5 58.1 5.7
+P06 Sehat 76.2 15.0 6.7
+P07 Infeksi 45.2 48.9 6.1
+P08 Sehat 88.0 8.4 7.1
+P09 Infeksi 35.8 61.4 5.6
+P10 Sehat 80.5 12.1 6.8
